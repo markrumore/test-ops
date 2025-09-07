@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/104884938081688145/760c6310904049028d5d0a973e84aca8/artifacts
+end_time: 1703108696822
+entry_point_name: ''
+experiment_id: '104884938081688145'
+lifecycle_stage: active
+run_id: 760c6310904049028d5d0a973e84aca8
+run_name: ambitious-lark-339
+run_uuid: 760c6310904049028d5d0a973e84aca8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703108692118
+status: 3
+tags: []
+user_id: azureuser

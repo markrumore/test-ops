@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/851620998405770415/c56cf817a5c64df289e0dd1a4b0b4822/artifacts
+end_time: 1703108504159
+entry_point_name: ''
+experiment_id: '851620998405770415'
+lifecycle_stage: active
+run_id: c56cf817a5c64df289e0dd1a4b0b4822
+run_name: bald-eel-259
+run_uuid: c56cf817a5c64df289e0dd1a4b0b4822
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703108499657
+status: 3
+tags: []
+user_id: azureuser

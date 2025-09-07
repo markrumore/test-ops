@@ -1,0 +1,6 @@
+artifact_location: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/104884938081688145
+creation_time: 1703108549669
+experiment_id: '104884938081688145'
+last_update_time: 1703108549669
+lifecycle_stage: active
+name: test_ops_v1.1

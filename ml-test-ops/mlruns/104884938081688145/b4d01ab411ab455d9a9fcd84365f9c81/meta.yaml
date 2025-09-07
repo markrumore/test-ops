@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/104884938081688145/b4d01ab411ab455d9a9fcd84365f9c81/artifacts
+end_time: 1703108625612
+entry_point_name: ''
+experiment_id: '104884938081688145'
+lifecycle_stage: active
+run_id: b4d01ab411ab455d9a9fcd84365f9c81
+run_name: gifted-bird-435
+run_uuid: b4d01ab411ab455d9a9fcd84365f9c81
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703108621005
+status: 3
+tags: []
+user_id: azureuser

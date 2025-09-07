@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/851620998405770415/8598b0fe48ff4c5f9a6a828dcb8a6ae1/artifacts
+end_time: 1703106971200
+entry_point_name: ''
+experiment_id: '851620998405770415'
+lifecycle_stage: active
+run_id: 8598b0fe48ff4c5f9a6a828dcb8a6ae1
+run_name: sassy-calf-204
+run_uuid: 8598b0fe48ff4c5f9a6a828dcb8a6ae1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703106966359
+status: 3
+tags: []
+user_id: azureuser

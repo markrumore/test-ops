@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/851620998405770415/c2139ad3da5341708828b52af302a449/artifacts
+end_time: 1703108393197
+entry_point_name: ''
+experiment_id: '851620998405770415'
+lifecycle_stage: active
+run_id: c2139ad3da5341708828b52af302a449
+run_name: stylish-fly-521
+run_uuid: c2139ad3da5341708828b52af302a449
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703108388464
+status: 3
+tags: []
+user_id: azureuser

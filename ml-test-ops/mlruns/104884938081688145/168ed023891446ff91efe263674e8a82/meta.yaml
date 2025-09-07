@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/104884938081688145/168ed023891446ff91efe263674e8a82/artifacts
+end_time: 1703108554558
+entry_point_name: ''
+experiment_id: '104884938081688145'
+lifecycle_stage: active
+run_id: 168ed023891446ff91efe263674e8a82
+run_name: stately-owl-653
+run_uuid: 168ed023891446ff91efe263674e8a82
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703108550154
+status: 3
+tags: []
+user_id: azureuser

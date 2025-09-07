@@ -1,0 +1,33 @@
+stages:
+  - build
+  - test
+  - deploy
+
+variables:
+  MLFLOW_TRACKING_URI: "http://your-mlflow-server:5000"  # Replace with the actual MLflow server URI
+
+before_script:
+  - python -m venv venv
+  - source venv/bin/activate
+  - pip install -r requirements.txt
+
+build:
+  stage: build
+  script:
+    - python preprocessing.py  # Run your preprocessing script
+    - python feature_engineering.py  # Run your feature engineering script
+    - mlflow run . -e train_model  # Train the model using MLflow
+
+test:
+  stage: test
+  script:
+    - python model_evaluation.py  # Run your model evaluation script
+    - python monitoring.py  # Run your monitoring script
+
+deploy:
+  stage: deploy
+  only:
+    - master  # Deploy only when changes are pushed to the master branch
+  script:
+    - python deployment.py  # Run your deployment script
+

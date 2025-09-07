@@ -1,0 +1,15 @@
+artifact_uri: /mnt/batch/tasks/shared/LS_root/mounts/clusters/mark-rumore--d32as-v4/code/Users/Mark.Rumore/CCB_DataScience/test_ops/mlruns/851620998405770415/54aac7a8526e47bf99e7e8df839d8517/artifacts
+end_time: 1703107107618
+entry_point_name: ''
+experiment_id: '851620998405770415'
+lifecycle_stage: active
+run_id: 54aac7a8526e47bf99e7e8df839d8517
+run_name: unequaled-kite-312
+run_uuid: 54aac7a8526e47bf99e7e8df839d8517
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1703107102707
+status: 3
+tags: []
+user_id: azureuser
